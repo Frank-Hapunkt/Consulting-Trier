@@ -1,0 +1,21 @@
+# Lokale Quellunterlagen und Entwürfe (nicht veröffentlichen)
+_quellen/
+_entwurf/
+_drafts/
+quellen/
+entwurf/
+Lebenslauf*
+CV*
+*.docx
+*.pdf
+*.zip
+
+# System- und Editordateien
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.vs/
+.claude/
+*.log
+*.tmp
