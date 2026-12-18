@@ -227,3 +227,17 @@ section { padding-block: clamp(3rem, 7vw, 5.5rem); }
   .site-header, .skip-link, .btn-row { display: none; }
   body { background: #fff; }
 }
+
+/* Chatbot-Fenster (n8n) an das Seitendesign angepasst */
+:root {
+  --chat--color-primary: #2c6e6a;
+  --chat--color-primary-shade-50: #1f5551;
+  --chat--color-primary-shade-100: #1f5551;
+  --chat--color-secondary: #14233d;
+  --chat--toggle--background: #14233d;
+  --chat--toggle--hover--background: #2c6e6a;
+  --chat--toggle--active--background: #2c6e6a;
+  --chat--header--background: #14233d;
+  --chat--window--z-index: 60;
+}
+@media print { #n8n-chat { display: none; } }
