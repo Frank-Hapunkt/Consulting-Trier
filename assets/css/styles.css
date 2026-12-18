@@ -229,7 +229,7 @@ section { padding-block: clamp(3rem, 7vw, 5.5rem); }
 }
 
 /* Chatbot-Fenster (n8n) an das Seitendesign angepasst */
-:root {
+#n8n-chat {
   --chat--color-primary: #2c6e6a;
   --chat--color-primary-shade-50: #1f5551;
   --chat--color-primary-shade-100: #1f5551;
@@ -240,4 +240,5 @@ section { padding-block: clamp(3rem, 7vw, 5.5rem); }
   --chat--header--background: #14233d;
   --chat--window--z-index: 60;
 }
+.site-footer { padding-bottom: 5.5rem; }
 @media print { #n8n-chat { display: none; } }
